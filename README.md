@@ -10,3 +10,7 @@
 ## Convertendo para Libra
 
 <img width="341" height="890" alt="Captura de tela 2025-08-18 204236" src="https://github.com/user-attachments/assets/0608fa79-9eda-4803-bfef-17e61e164b8b" />
+
+## Convertendo para Dolar
+
+<img width="342" height="890" alt="Captura de tela 2025-08-18 203641" src="https://github.com/user-attachments/assets/ab790fe1-9e77-422f-944a-7aeadca97dd8" />
