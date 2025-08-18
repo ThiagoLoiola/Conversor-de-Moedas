@@ -7,6 +7,6 @@
 
 <p>A seguir tem algumas imagens do aplicativo em funcionamento</p>
 
-Convertendo para Libra
+##Convertendo para Libra
 
 <img width="341" height="890" alt="Captura de tela 2025-08-18 204236" src="https://github.com/user-attachments/assets/0608fa79-9eda-4803-bfef-17e61e164b8b" />
