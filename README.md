@@ -7,3 +7,5 @@
 
 <p>A seguir tem algumas imagens do aplicativo em funcionamento</p>
 
+<img src= "./assets/ConvertDolar" >
+
